@@ -1,0 +1,80 @@
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  border: none;
+  color: white;
+}
+
+.table {
+  color: white;
+}
+
+.table thead {
+  background-color: #334155;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #3b82f6, #6366f1);
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.btn-warning {
+  background-color: #f59e0b;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-warning:hover {
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-danger:hover {
+  transform: translateY(-2px);
+}
+
+.card {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
