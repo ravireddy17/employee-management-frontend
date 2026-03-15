@@ -1,4 +1,20 @@
-# React + Vite
+# Employee Management System - Frontend
+
+## Tech Stack
+- React (Vite)
+- Bootstrap
+- Axios
+- React Toastify
+
+## Features
+- CRUD Operations
+- Live Search
+- Modern UI (Dark + Glassmorphism)
+- Toast Notifications
+
+## Run
+npm install
+npm run dev# React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
